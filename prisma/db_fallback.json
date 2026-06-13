@@ -1,0 +1,206 @@
+{
+  "users": [
+    {
+      "id": "admin-user-id",
+      "name": "EduTrack Admin",
+      "email": "admin@edutrack.in",
+      "password": "$2b$10$TXwn5x1QQQz5NTL/eShgw.WgCWAeRLPSC8n3ypanMr7ekp6j530wS",
+      "role": "ADMIN",
+      "createdAt": "2026-06-08T08:00:13.323Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-jee-mains",
+      "title": "JEE Mains",
+      "slug": "jee-mains",
+      "description": "Comprehensive coaching for JEE Mains with weekly test series, mock exams, and customized study material for GSEB/CBSE students.",
+      "duration": "1 Year",
+      "fees": 85000,
+      "isActive": true,
+      "category": "JEE",
+      "createdAt": "2026-06-08T08:00:13.324Z"
+    },
+    {
+      "id": "course-neet-foundation",
+      "title": "NEET Foundation",
+      "slug": "neet-foundation",
+      "description": "Medical entrance foundation program specializing in Physics, Chemistry, and Biology. Features expert doctor guidance.",
+      "duration": "2 Years",
+      "fees": 120000,
+      "isActive": true,
+      "category": "NEET",
+      "createdAt": "2026-06-08T08:00:13.324Z"
+    },
+    {
+      "id": "course-class-10-board",
+      "title": "Class 10 Board",
+      "slug": "class-10-board",
+      "description": "High-scoring targeted batch for GSEB and CBSE Class 10 board students. Focuses on Math, Science, and English.",
+      "duration": "10 Months",
+      "fees": 45000,
+      "isActive": true,
+      "category": "Board",
+      "createdAt": "2026-06-08T08:00:13.324Z"
+    },
+    {
+      "id": "course-spoken-english",
+      "title": "Spoken English",
+      "slug": "spoken-english",
+      "description": "Interactive spoken English course designed for students and working professionals in Rajkot. Includes public speaking modules.",
+      "duration": "3 Months",
+      "fees": 12000,
+      "isActive": true,
+      "category": "Spoken English",
+      "createdAt": "2026-06-08T08:00:13.324Z"
+    },
+    {
+      "id": "course-ca-foundation",
+      "title": "CA Foundation",
+      "slug": "ca-foundation",
+      "description": "Rigorous preparation for CA Foundation exams covering Accounts, Law, Math, and Economics with certified Chartered Accountants.",
+      "duration": "6 Months",
+      "fees": 35000,
+      "isActive": true,
+      "category": "Board",
+      "createdAt": "2026-06-08T08:00:13.324Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "student-aarav-mehta",
+      "name": "Aarav Mehta",
+      "phone": "9876543210",
+      "email": "aarav@gmail.com",
+      "address": "101, Shanti Nagar, Kalawad Road, Rajkot",
+      "courseId": "course-jee-mains",
+      "joinDate": "2026-04-01T00:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": "student-priya-patel",
+      "name": "Priya Patel",
+      "phone": "9823456789",
+      "email": "priya@yahoo.com",
+      "address": "B-402, Radhe Apartments, Yagnik Road, Rajkot",
+      "courseId": "course-neet-foundation",
+      "joinDate": "2026-05-01T00:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": "student-devang-joshi",
+      "name": "Devang Joshi",
+      "phone": "9908765432",
+      "email": "devang@gmail.com",
+      "address": "22, Gokuldham, Mavdi, Rajkot",
+      "courseId": "course-class-10-board",
+      "joinDate": "2026-06-01T00:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": "std-1780905957651",
+      "name": "Browser Tester",
+      "phone": "9876543210",
+      "email": "test@browser.com",
+      "address": "Rajkot, Gujarat",
+      "courseId": "course-spoken-english",
+      "joinDate": "2026-06-08T00:00:00.000Z",
+      "isActive": true
+    }
+  ],
+  "fees": [
+    {
+      "id": "fee-aarav-1",
+      "studentId": "student-aarav-mehta",
+      "amount": 45000,
+      "dueDate": "2026-04-10T00:00:00.000Z",
+      "paidDate": "2026-04-05T00:00:00.000Z",
+      "status": "PAID",
+      "method": "UPI",
+      "receiptNo": "REC-2026-001"
+    },
+    {
+      "id": "fee-aarav-2",
+      "studentId": "student-aarav-mehta",
+      "amount": 40000,
+      "dueDate": "2026-09-10T00:00:00.000Z",
+      "paidDate": "2026-06-13T00:00:00.000Z",
+      "status": "PAID",
+      "method": "UPI",
+      "receiptNo": "ET-2026-759753"
+    },
+    {
+      "id": "fee-priya-1",
+      "studentId": "student-priya-patel",
+      "amount": 40000,
+      "dueDate": "2026-05-10T00:00:00.000Z",
+      "paidDate": "2026-05-08T00:00:00.000Z",
+      "status": "PAID",
+      "method": "Bank Transfer",
+      "receiptNo": "REC-2026-002"
+    },
+    {
+      "id": "fee-priya-2",
+      "studentId": "student-priya-patel",
+      "amount": 40000,
+      "dueDate": "2026-08-10T00:00:00.000Z",
+      "paidDate": "2026-06-01T00:00:00.000Z",
+      "status": "PAID",
+      "method": "Cash",
+      "receiptNo": "REC-2026-003"
+    },
+    {
+      "id": "fee-priya-3",
+      "studentId": "student-priya-patel",
+      "amount": 40000,
+      "dueDate": "2026-11-10T00:00:00.000Z",
+      "paidDate": null,
+      "status": "PENDING",
+      "method": null,
+      "receiptNo": null
+    },
+    {
+      "id": "fee-devang-1",
+      "studentId": "student-devang-joshi",
+      "amount": 45000,
+      "dueDate": "2026-06-05T00:00:00.000Z",
+      "paidDate": null,
+      "status": "OVERDUE",
+      "method": null,
+      "receiptNo": null
+    },
+    {
+      "id": "fee-std-1780905957651-1780905957651",
+      "studentId": "std-1780905957651",
+      "amount": 12000,
+      "dueDate": "2026-06-18T08:05:57.651Z",
+      "paidDate": null,
+      "status": "PENDING",
+      "method": null,
+      "receiptNo": null
+    },
+    {
+      "id": "fee-1780905960663",
+      "studentId": "std-1780905957651",
+      "amount": 12000,
+      "dueDate": "2026-07-08T08:06:00.227Z",
+      "paidDate": null,
+      "status": "PENDING",
+      "method": null,
+      "receiptNo": null
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq-1781354840583",
+      "name": "manthan manani",
+      "phone": "9099215815",
+      "email": "manthanmanani1911@gmail.com",
+      "city": "Rajkot",
+      "message": null,
+      "courseId": "course-neet-foundation",
+      "status": "NEW",
+      "createdAt": "2026-06-13T12:47:20.583Z"
+    }
+  ]
+}

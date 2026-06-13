@@ -1,0 +1,90 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  password  String
+  role      Role     @default(ADMIN)
+  createdAt DateTime @default(now())
+}
+
+enum Role {
+  ADMIN
+  SUPER_ADMIN
+}
+
+model Course {
+  id          String    @id @default(cuid())
+  title       String
+  slug        String    @unique
+  description String
+  duration    String    // e.g. "6 months"
+  fees        Float
+  isActive    Boolean   @default(true)
+  category    String    // e.g. "JEE", "NEET", "Board", "Spoken English"
+  students    Student[]
+  inquiries   Inquiry[]
+  createdAt   DateTime  @default(now())
+}
+
+model Inquiry {
+  id        String        @id @default(cuid())
+  name      String
+  phone     String
+  email     String?
+  city      String        @default("Rajkot")
+  message   String?
+  courseId  String?
+  course    Course?       @relation(fields: [courseId], references: [id])
+  status    InquiryStatus @default(NEW)
+  createdAt DateTime      @default(now())
+}
+
+enum InquiryStatus {
+  NEW
+  CONTACTED
+  ENROLLED
+  LOST
+}
+
+model Student {
+  id         String    @id @default(cuid())
+  name       String
+  phone      String
+  email      String?
+  address    String?
+  courseId   String
+  course     Course    @relation(fields: [courseId], references: [id])
+  joinDate   DateTime  @default(now())
+  fees       Fee[]
+  isActive   Boolean   @default(true)
+}
+
+model Fee {
+  id          String    @id @default(cuid())
+  studentId   String
+  student     Student   @relation(fields: [studentId], references: [id])
+  amount      Float
+  dueDate     DateTime
+  paidDate    DateTime?
+  status      FeeStatus @default(PENDING)
+  method      String?   // Cash / UPI / Bank Transfer
+  receiptNo   String?
+}
+
+enum FeeStatus {
+  PENDING
+  PAID
+  OVERDUE
+  WAIVED
+}
